@@ -1,4 +1,16 @@
 class Shirt:
+
+    #parameter less constructor
+    # def __init__(self):
+    #         self.sid=101
+    #         self.sname='formal'
+    #         self.price=800
+    #         self.size='XXL'
+    
+    
+    
+
+    #paramterized constructor
     def __init__(self,sid,sname,price,size):
         self.sid=sid
         self.sname=sname

@@ -1,4 +1,13 @@
 class Product:
+
+     #parameterless constructor
+    # def __init__(self):
+    #         self.pid=101
+    #         self.pname='pen'
+    #         self.price=800
+    #         self.qty=10
+            
+    #Parameterized constructor
     def __init__(self,pid,pname,price,qty):
         self.pid=pid
         self.pname=pname

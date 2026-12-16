@@ -1,4 +1,13 @@
 class Book:
+
+    #parameterless constructor
+    # def __init__(self):
+    #     self.bid=101
+    #     self.bname='Ramayana'
+    #     self.price=900
+    #     self.author='Rishi Walmiki'
+
+    #parameterized Constructor
     def __init__(self,bid,bname,price,author):
         self.bid=bid
         self.bname=bname

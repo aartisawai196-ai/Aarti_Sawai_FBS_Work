@@ -5,3 +5,5 @@ sum=0
 for i in li:
     sum+=i
 print(f"sum of elememts is :{sum}")
+
+
