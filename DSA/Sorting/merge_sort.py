@@ -1,0 +1,1 @@
+#merge sort is divide and conquer technique we divide untill single element 
