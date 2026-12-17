@@ -3,6 +3,7 @@
 # create object of student class(Outside sy and ty package) having roll number 
 # name,symarks and tymarks add the marks of sy and ty computer subjects and calculate grade("A" for>=70,"B" for>=60,
 # "C" for>=50,"Pass class" for>=40, else "FAIL") and display the result of the student in proper format
+from abc import ABC,abstractmethod
 from SY.sym import Symarks
 from TY.tym import Tymarks
 class Student(Symarks,Tymarks):
@@ -31,10 +32,9 @@ class Student(Symarks,Tymarks):
     def __str__(self):
                return super.__str____str__()+f'Student roll no{self.rno} student name {self.name} students symmarks{self.symarks} student tymarks{self.tymarks} Student grade {Student.Grade}'
         
-    def cal_computer(self):
-             self.symarks=self.computer_total+self.electronic_total
+    @abstractmethod
     def cal_marks(self):
-             self.tymarks=self.theory+self.practical
+            pass
 
 
 st=Student(101,'aarti',80,90,90,75,90,90,80)

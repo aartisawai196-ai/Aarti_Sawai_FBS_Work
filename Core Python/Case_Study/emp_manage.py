@@ -1,4 +1,4 @@
-# from hr import Hr
+from hr import Hr
 from dev import Dev
 
 class EmployeeManage:
