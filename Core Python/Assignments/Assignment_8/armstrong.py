@@ -1,4 +1,4 @@
-
+#write a prog to check number is armstrong or not use separate functions for each task
 def count_digit(n):
     return len(str(n))
 
