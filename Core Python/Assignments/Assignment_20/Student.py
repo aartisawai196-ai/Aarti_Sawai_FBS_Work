@@ -3,43 +3,47 @@
 # create object of student class(Outside sy and ty package) having roll number 
 # name,symarks and tymarks add the marks of sy and ty computer subjects and calculate grade("A" for>=70,"B" for>=60,
 # "C" for>=50,"Pass class" for>=40, else "FAIL") and display the result of the student in proper format
-from abc import ABC,abstractmethod
+
 from SY.sym import Symarks
 from TY.tym import Tymarks
-class Student(Symarks,Tymarks):
-    Grade=""
-    # s=Symarks(80,50,70)
-    # t=Tymarks(90,70)
-    def __init__(self,rno,name,symarks,tymarks,computer_total,math_total,electronic_total,theory,practical):
-        super().__init__(computer_total,math_total,electronic_total)
-        super().__init__(theory,practical)
+class Student:
+    def __init__(self,rno,name,sy,ty):
+          
         self.rno=rno
         self.name=name
-        self.symarks=symarks
-        self.tymarks=tymarks
+        self.sy=sy
+        self.ty=ty
 
-        if self.tymarks>=70:
-            Student.Grade="A"
-        elif self.tymarks>=60:
-            Student.Grade="B"
-        elif self.tymarks>=50:
-            Student.Grade="C"
-        elif self.tymarks>=40:
-            Student.Grade="Pass"
-        else:
-               Student.Grade="FAIL"
+    def display(self):
+              ty_total=self.ty.theory+self.ty.practical
+              total=self.sy.computer_total+ty_total
+              per=total/200*100
+              if per>=70:
+                Grade="A"
+              elif per>=60:
+                Grade="B"
+              elif per>=50:
+                Grade="C"
+              elif per>=40:
+                Grade="Pass"
+              else:
+                Grade="FAIL"
 
-    def __str__(self):
-               return super.__str____str__()+f'Student roll no{self.rno} student name {self.name} students symmarks{self.symarks} student tymarks{self.tymarks} Student grade {Student.Grade}'
-        
-    @abstractmethod
-    def cal_marks(self):
-            pass
+              print("------------Student Result----------")
+              print("Roll no :",self.rno)
+              print("Name :",self.name)
+              print("SY computer :",self.sy.computer_total,"/100")
+              print("TY Computer:",ty_total,"/100")
+              print("Total :",total,"/200")
+              print("Percentage :",per)
+              print("Grade :",Grade)
 
 
-st=Student(101,'aarti',80,90,90,75,90,90,80)
+rno=int(input("Enter students roll no"))
+name=input("Enter students name")
+sy=Symarks(80,75,80)
+ty=Tymarks(65,25)
 
-print(st)
-
-        
+s=Student(rno,name,sy,ty)
+s.display()      
         

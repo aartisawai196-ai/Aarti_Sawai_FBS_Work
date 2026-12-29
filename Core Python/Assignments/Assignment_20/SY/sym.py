@@ -4,6 +4,4 @@ class Symarks:
         self.math_total=math_total
         self.electronics_total=electronics_total
 
-    def __str__(self):
-        return f'Computer Total{self.computer_total} math total {self.math_total}electronics total{self.electronics_total}'
-
+    
