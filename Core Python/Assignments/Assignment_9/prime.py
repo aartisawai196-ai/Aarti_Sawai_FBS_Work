@@ -1,3 +1,4 @@
+# WAP to check no is prime or not using recusrion 
 # Traditional method by using for loops
 # n=2
 # for i in range(2,n):
@@ -9,8 +10,17 @@
 
 # By using Recursion
 def prime(n,i):
-    if n%i==0:
-        return 0
-    return prime(n%i,i+1)
+    if n<=1:
+        return False
 
-print(prime(5,2))
+    if n%i==0:
+        return False
+    if i*i>n:
+        return True
+    
+    return prime(n,i+1)
+
+if prime(11,2):
+    print("Prime")
+else:
+    print("Not Prime")

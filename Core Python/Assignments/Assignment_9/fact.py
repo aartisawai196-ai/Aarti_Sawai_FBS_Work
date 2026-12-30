@@ -1,3 +1,4 @@
+#WAP to calculate factorial using recursion
 def fun(n):
     if n==0:
         return 1
